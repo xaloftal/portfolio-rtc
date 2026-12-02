@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import SectionLayout from './SectionLayout';
 import { ArrowRight, Download } from 'lucide-react';
 import { TypeAnimation } from 'react-type-animation';
+import photo from '../assets/photo.jpg';
 
 export default function About() {
   const animationRef = useRef(null);
@@ -76,7 +77,7 @@ export default function About() {
           <div className="w-64 h-64 md:w-80 md:h-80 rounded-full bg-gradient-to-tr from-primary to-secondary p-1">
             <div className="w-full h-full rounded-full bg-background flex items-center justify-center overflow-hidden">
               <img
-                src="../assets/photo.jpg"
+                src={photo}
                 alt="Profile"
                 className="w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity"
               />
