@@ -76,7 +76,7 @@ export default function About() {
           <div className="w-64 h-64 md:w-80 md:h-80 rounded-full bg-gradient-to-tr from-primary to-secondary p-1">
             <div className="w-full h-full rounded-full bg-background flex items-center justify-center overflow-hidden">
               <img
-                src="https://media.licdn.com/dms/image/v2/D4E03AQElI7XeUV74Jw/profile-displayphoto-scale_400_400/B4EZ.F4ShfIkAg-/0/1784657554994?e=1789603200&v=beta&t=OzVizc-ZxA9SKbJ1qm6vcofmLc9N4kD6Yu99WmjkZi0"
+                src="../assets/photo.jpg"
                 alt="Profile"
                 className="w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity"
               />
